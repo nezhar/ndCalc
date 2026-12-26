@@ -18,9 +18,9 @@
     "@angular/platform-browser": "~22.3.4",
     "@angular/platform-browser-dynamic": "~22.3.4",
     "@angular/router": "~22.3.4",
-    "@awesome-cordova-plugins/core": "^6.6.0",
-    "@awesome-cordova-plugins/splash-screen": "^6.6.0",
-    "@awesome-cordova-plugins/status-bar": "^6.6.0",
+    "@awesome-cordova-plugins/core": "^9.7.0",
+    "@awesome-cordova-plugins/splash-screen": "^9.7.0",
+    "@awesome-cordova-plugins/status-bar": "^9.7.0",
     "@ionic/angular": "^9.1.2",
     "rxjs": "^7.5.0",
     "tslib": "^2.6.0",
@@ -38,11 +38,10 @@
     "@ionic/cordova-builders": "^13.0.0",
     "@types/jasmine": "~5.1.4",
     "@types/node": "^24.19.5",
-    "cordova-android": "^12.0.1",
-    "cordova-plugin-device": "^2.0.3",
+    "cordova-android": "^15.1.0",
+    "cordova-plugin-device": "^3.0.0",
     "cordova-plugin-ionic-keyboard": "^2.2.0",
-    "cordova-plugin-ionic-webview": "^5.0.0",
-    "cordova-plugin-splashscreen": "^6.0.2",
+    "cordova-plugin-ionic-webview": "^5.0.1",
     "cordova-plugin-statusbar": "^4.0.0",
     "istanbul-lib-instrument": "^6.0.3",
     "jasmine-core": "~5.1.0",
@@ -58,10 +57,7 @@
     "plugins": {
       "cordova-plugin-statusbar": {},
       "cordova-plugin-device": {},
-      "cordova-plugin-splashscreen": {},
-      "cordova-plugin-ionic-webview": {
-        "ANDROID_SUPPORT_ANNOTATIONS_VERSION": "27.+"
-      },
+      "cordova-plugin-ionic-webview": {},
       "cordova-plugin-ionic-keyboard": {}
     },
     "platforms": [
