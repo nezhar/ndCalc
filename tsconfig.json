@@ -3,7 +3,6 @@
   "compilerOptions": {
     "outDir": "./dist/out-tsc",
     "strict": false,
-    "skipLibCheck": true,
     "sourceMap": true,
     "declaration": false,
     "module": "esnext",
