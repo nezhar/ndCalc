@@ -20,7 +20,6 @@
     "@angular/router": "~22.3.4",
     "@awesome-cordova-plugins/core": "^9.7.0",
     "@awesome-cordova-plugins/splash-screen": "^9.7.0",
-    "@awesome-cordova-plugins/status-bar": "^9.7.0",
     "@ionic/angular": "^9.1.2",
     "rxjs": "^7.5.0",
     "tslib": "^2.6.0",
@@ -42,7 +41,6 @@
     "cordova-plugin-device": "^3.0.0",
     "cordova-plugin-ionic-keyboard": "^2.2.0",
     "cordova-plugin-ionic-webview": "^5.0.1",
-    "cordova-plugin-statusbar": "^4.0.0",
     "istanbul-lib-instrument": "^6.0.3",
     "jasmine-core": "~5.1.0",
     "karma": "~6.4.3",
@@ -55,7 +53,6 @@
   "description": "An Ionic project",
   "cordova": {
     "plugins": {
-      "cordova-plugin-statusbar": {},
       "cordova-plugin-device": {},
       "cordova-plugin-ionic-webview": {},
       "cordova-plugin-ionic-keyboard": {}
