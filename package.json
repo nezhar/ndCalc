@@ -7,9 +7,7 @@
     "ng": "ng",
     "start": "ng serve",
     "build": "ng build",
-    "test": "ng test",
-    "lint": "ng lint",
-    "e2e": "ng e2e"
+    "test": "ng test"
   },
   "private": true,
   "dependencies": {
@@ -41,9 +39,7 @@
     "@angular/language-service": "~17.3.2",
     "@ionic/angular-toolkit": "^11.0.1",
     "@types/jasmine": "~5.1.4",
-    "@types/jasminewd2": "~2.0.8",
     "@types/node": "~20.12.2",
-    "codelyzer": "^6.0.2",
     "cordova-android": "^12.0.1",
     "cordova-plugin-device": "^2.0.3",
     "cordova-plugin-ionic-keyboard": "^2.2.0",
@@ -52,15 +48,11 @@
     "cordova-plugin-statusbar": "^4.0.0",
     "cordova-plugin-whitelist": "^1.3.4",
     "jasmine-core": "~5.1.0",
-    "jasmine-spec-reporter": "~7.0.0",
     "karma": "~6.4.3",
     "karma-chrome-launcher": "~3.2.0",
     "karma-coverage-istanbul-reporter": "~3.0.3",
     "karma-jasmine": "~5.1.0",
     "karma-jasmine-html-reporter": "^2.1.0",
-    "protractor": "^7.0.0",
-    "ts-node": "~10.9.2",
-    "tslint": "~6.1.2",
     "typescript": "~5.4.3"
   },
   "description": "An Ionic project",
