@@ -1,11 +1,13 @@
-import { Component, OnInit, OnDestroy } from '@angular/core';
+import { Component, OnInit, OnDestroy, ChangeDetectionStrategy } from '@angular/core';
 import { FormGroup, FormControl } from '@angular/forms';
 import { Subscription } from 'rxjs';
 
 @Component({
   selector: 'app-exposure',
   templateUrl: 'exposure.page.html',
-  styleUrls: ['exposure.page.scss']
+  styleUrls: ['exposure.page.scss'],
+  changeDetection: ChangeDetectionStrategy.Eager,
+  standalone: false
 })
 export class ExposurePage implements OnInit, OnDestroy {
 
