@@ -31,7 +31,7 @@ jobs:
         run: npm ci
 
       - name: Add Android platform
-        run: ionic cordova platform add android@latest
+        run: ionic cordova platform add android --no-resources
 
       - name: Build Android Dev APK
         run: ionic cordova build android
