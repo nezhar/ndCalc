@@ -21,7 +21,7 @@
     "@awesome-cordova-plugins/core": "^6.6.0",
     "@awesome-cordova-plugins/splash-screen": "^6.6.0",
     "@awesome-cordova-plugins/status-bar": "^6.6.0",
-    "@ionic/angular": "^8.8.22",
+    "@ionic/angular": "^9.1.2",
     "rxjs": "^7.5.0",
     "tslib": "^2.6.0",
     "zone.js": "~0.16.4"
