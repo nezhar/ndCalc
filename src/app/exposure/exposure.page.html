@@ -21,13 +21,17 @@
   <div [formGroup]=pageForm>
     <ion-item>
       <ion-select label="Base Exposure" formControlName="exposure" ok-text="Ok" cancel-text="Close">
-        <ion-select-option [value]="exposure.value" *ngFor="let exposure of exposureValues">{{ exposure.display }}</ion-select-option>
+        @for (exposure of exposureValues; track exposure) {
+          <ion-select-option [value]="exposure.value">{{ exposure.display }}</ion-select-option>
+        }
       </ion-select>
     </ion-item>
 
     <ion-item>
       <ion-select label="Stops/ND Value" formControlName="stops" ok-text="Ok" cancel-text="Close">
-        <ion-select-option [value]="stop.value" *ngFor="let stop of stopValues">{{ stop.display }}</ion-select-option>
+        @for (stop of stopValues; track stop) {
+          <ion-select-option [value]="stop.value">{{ stop.display }}</ion-select-option>
+        }
       </ion-select>
     </ion-item>
   </div>
